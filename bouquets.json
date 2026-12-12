@@ -1,0 +1,221 @@
+[
+  {
+    "id": "zymova-zirka",
+    "name": "Зимова зірка",
+    "category": "Новорічні",
+    "price": 2450,
+    "image": "img/bouquets/zymova-zirka.jpg",
+    "description": "Ялинка з червоних троянд з шишками, ягодами й ялинковими кульками. Головна прикраса святкового столу.",
+    "flowers": [
+      { "name": "Троянда", "color": "червона", "count": 25 },
+      { "name": "Шишка", "color": "натуральна", "count": 9 },
+      { "name": "Ялинкова кулька", "color": "рожева", "count": 7 }
+    ]
+  },
+  {
+    "id": "zolota-yalynka",
+    "name": "Золота ялинка",
+    "category": "Новорічні",
+    "price": 1350,
+    "image": "img/bouquets/zolota-yalynka.jpg",
+    "description": "Композиція з ялиці й сухоцвітів із золотими кульками. Стоїть усі свята.",
+    "flowers": [
+      { "name": "Ялиця (гілка)", "color": "зелена", "count": 7 },
+      { "name": "Сухоцвіти", "color": "золоті", "count": 5 },
+      { "name": "Ялинкова кулька", "color": "золота", "count": 6 }
+    ]
+  },
+  {
+    "id": "yalynkova-kazka",
+    "name": "Ялинкова казка",
+    "category": "Новорічні",
+    "price": 690,
+    "image": "img/bouquets/yalynkova-kazka.jpg",
+    "description": "Невелика композиція з хвої, кориці й горіхів. Пахне Новим роком.",
+    "flowers": [
+      { "name": "Ялиця (гілка)", "color": "зелена", "count": 5 },
+      { "name": "Кориця", "color": "натуральна", "count": 3 },
+      { "name": "Ялинкова кулька", "color": "золота", "count": 3 }
+    ]
+  },
+  {
+    "id": "zymova-nizhnist",
+    "name": "Зимова ніжність",
+    "category": "Новорічні",
+    "price": 1650,
+    "image": "img/bouquets/zymova-nizhnist.jpg",
+    "description": "Рожеві кущові троянди з евкаліптом і сріблястою зеленню. Ніжний подарунок на свята.",
+    "flowers": [
+      { "name": "Кущова троянда", "color": "рожева", "count": 7 },
+      { "name": "Протея", "color": "рожева", "count": 1 },
+      { "name": "Евкаліпт", "color": "зелений", "count": 5 }
+    ]
+  },
+  {
+    "id": "lodianykova-kazka",
+    "name": "Льодяникова казка",
+    "category": "Новорічні",
+    "price": 1190,
+    "image": "img/bouquets/lodianykova-kazka.jpg",
+    "description": "Червоні троянди з льодяниками-тростинками у зеленій обгортці. Для тих, хто любить солодке.",
+    "flowers": [
+      { "name": "Троянда", "color": "червона", "count": 9 },
+      { "name": "Льодяник", "color": "біло-червоний", "count": 5 },
+      { "name": "Аспарагус", "color": "зелений", "count": 3 }
+    ]
+  },
+  {
+    "id": "yabluchne-rizdvo",
+    "name": "Яблучне Різдво",
+    "category": "Новорічні",
+    "price": 1290,
+    "image": "img/bouquets/yabluchne-rizdvo.jpg",
+    "description": "Букет з хвої, червоних ягід, бавовни й яблук. Можна з'їсти частину подарунка.",
+    "flowers": [
+      { "name": "Ялиця (гілка)", "color": "зелена", "count": 7 },
+      { "name": "Яблуко", "color": "червоне", "count": 3 },
+      { "name": "Бавовна", "color": "біла", "count": 5 }
+    ]
+  },
+  {
+    "id": "rozheva-mriia",
+    "name": "Рожева мрія",
+    "category": "Романтичні",
+    "price": 1250,
+    "image": "img/bouquets/rozheva-mriia.jpg",
+    "description": "Рожеві троянди й коралові гвоздики в м'ятній обгортці. Свіжо, як перше побачення.",
+    "flowers": [
+      { "name": "Троянда", "color": "рожева", "count": 7 },
+      { "name": "Гвоздика", "color": "коралова", "count": 5 },
+      { "name": "Альстромерія", "color": "рожева", "count": 3 }
+    ]
+  },
+  {
+    "id": "iahidnyi-sorbet",
+    "name": "Ягідний сорбет",
+    "category": "Романтичні",
+    "price": 1590,
+    "image": "img/bouquets/iahidnyi-sorbet.jpg",
+    "description": "Пишний букет з бузкових троянд і хризантем з евкаліптом.",
+    "flowers": [
+      { "name": "Троянда", "color": "бузкова", "count": 9 },
+      { "name": "Хризантема", "color": "фіолетова", "count": 5 },
+      { "name": "Евкаліпт", "color": "зелений", "count": 5 }
+    ]
+  },
+  {
+    "id": "pudrova-nizhnist",
+    "name": "Пудрова ніжність",
+    "category": "Романтичні",
+    "price": 1240,
+    "image": "img/bouquets/pudrova-nizhnist.jpg",
+    "description": "Персикові кущові троянди й гвоздики з евкаліптом у рожевій обгортці.",
+    "flowers": [
+      { "name": "Кущова троянда", "color": "персикова", "count": 7 },
+      { "name": "Гвоздика", "color": "бузкова", "count": 3 },
+      { "name": "Евкаліпт", "color": "зелений", "count": 4 }
+    ]
+  },
+  {
+    "id": "buzkovyi-tuman",
+    "name": "Бузковий туман",
+    "category": "Ніжні",
+    "price": 1180,
+    "image": "img/bouquets/buzkova-mriia.jpg",
+    "description": "Великий букет у бузкових відтінках з гвоздиками, хризантемами й лавандою.",
+    "flowers": [
+      { "name": "Гвоздика", "color": "бузкова", "count": 7 },
+      { "name": "Хризантема", "color": "біла", "count": 5 },
+      { "name": "Лаванда", "color": "фіолетова", "count": 5 }
+    ]
+  },
+  {
+    "id": "svitanok-u-sadu",
+    "name": "Світанок у саду",
+    "category": "Ніжні",
+    "price": 980,
+    "image": "img/bouquets/svitanok-u-sadu.jpg",
+    "description": "Легкий букет з кущових троянд і гіпсофіли, ніби щойно з саду.",
+    "flowers": [
+      { "name": "Кущова троянда", "color": "кремова", "count": 5 },
+      { "name": "Гіпсофіла", "color": "біла", "count": 3 },
+      { "name": "Альстромерія", "color": "рожева", "count": 3 }
+    ]
+  },
+  {
+    "id": "perlynka",
+    "name": "Перлинка",
+    "category": "Ніжні",
+    "price": 890,
+    "image": "img/bouquets/perlynka.jpg",
+    "description": "Білі альстромерії з кремовими кущовими трояндами. Ніжний букет без зайвого.",
+    "flowers": [
+      { "name": "Альстромерія", "color": "біла", "count": 7 },
+      { "name": "Кущова троянда", "color": "кремова", "count": 3 }
+    ]
+  },
+  {
+    "id": "vyshnevyi-bal",
+    "name": "Вишневий бал",
+    "category": "Яскраві",
+    "price": 940,
+    "image": "img/bouquets/vyshnevyi-bal.jpg",
+    "description": "Насичені вишневі й бузкові відтінки: хризантеми, троянди й левкої.",
+    "flowers": [
+      { "name": "Хризантема", "color": "вишнева", "count": 5 },
+      { "name": "Троянда", "color": "бузкова", "count": 3 },
+      { "name": "Левкой", "color": "рожевий", "count": 3 }
+    ]
+  },
+  {
+    "id": "smarahdovyi-poryv",
+    "name": "Смарагдовий порив",
+    "category": "Яскраві",
+    "price": 1090,
+    "image": "img/bouquets/smarahdovyi-poryv.jpg",
+    "description": "Помаранчеві троянди з зеленою еустомою. Яскравий контраст для гарного настрою.",
+    "flowers": [
+      { "name": "Троянда", "color": "помаранчева", "count": 7 },
+      { "name": "Еустома", "color": "зелена", "count": 5 },
+      { "name": "Евкаліпт", "color": "зелений", "count": 3 }
+    ]
+  },
+  {
+    "id": "vanilna-khmara",
+    "name": "Ванільна хмара",
+    "category": "Весільні",
+    "price": 1380,
+    "image": "img/bouquets/vanilna-khmara.jpg",
+    "description": "Білі троянди й еустома. Класичний букет для весілля чи заручин.",
+    "flowers": [
+      { "name": "Троянда", "color": "біла", "count": 9 },
+      { "name": "Еустома", "color": "біла", "count": 5 }
+    ]
+  },
+  {
+    "id": "litnii-sad",
+    "name": "Літній сад",
+    "category": "Польові",
+    "price": 1720,
+    "image": "img/bouquets/litnii-sad.jpg",
+    "description": "Гербери, ромашки й троянди у світлих тонах. Шматочок літа будь-якої пори року.",
+    "flowers": [
+      { "name": "Гербера", "color": "рожева", "count": 7 },
+      { "name": "Ромашка", "color": "біла", "count": 7 },
+      { "name": "Троянда", "color": "рожева", "count": 5 }
+    ]
+  },
+  {
+    "id": "lisova-feia",
+    "name": "Лісова фея",
+    "category": "Польові",
+    "price": 860,
+    "image": "img/bouquets/lisova-feia.jpg",
+    "description": "Польовий букет з ромашок, хризантем і білої лілії.",
+    "flowers": [
+      { "name": "Ромашка", "color": "біла", "count": 7 },
+      { "name": "Хризантема", "color": "бузкова", "count": 5 },
+      { "name": "Лілія", "color": "біла", "count": 1 }
+    ]
+  }
+]

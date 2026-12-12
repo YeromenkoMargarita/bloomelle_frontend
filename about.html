@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Про нас - Bloomelle</title>
+  <link rel="icon" href="img/logo.png">
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700&display=swap">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <header>
+    <div class="container">
+      <a class="logo" href="index.html"><img src="img/logo.png" alt="Логотип">Bloomelle</a>
+      <nav>
+        <ul>
+        <li><a href="index.html">Головна</a></li>
+        <li><a href="catalog.html">Каталог</a></li>
+        <li><a href="new-year.html">Новий рік</a></li>
+        <li><a href="generator.html">Генератор</a></li>
+        <li><a href="delivery.html">Доставка</a></li>
+        <li><a href="about.html" class="active">Про нас</a></li>
+        </ul>
+      </nav>
+      <div class="header-right">
+        <a class="login" href="account.html">Кабінет</a>
+        <a class="cart" href="#">Кошик (0)</a>
+      </div>
+    </div>
+  </header>
+
+  <main class="container">
+    <nav class="breadcrumbs" aria-label="Хлібні крихти">
+      <a href="index.html">Головна</a> › <span>Про нас</span>
+    </nav>
+    <h1>Про нас</h1>
+
+    <section class="two-columns">
+      <div>
+        <p>Bloomelle - невелика квіткова студія в Києві. Ми збираємо букети в день доставки з квітів, які привезли зранку.</p>
+        <p>Кожен букет складаємо під людину й привід.</p>
+        <h2>Контакти</h2>
+        <address>
+          Київ, вул. Квіткова, 7<br>
+          +38 (044) 123-45-67<br>
+          hello@bloomelle.ua
+        </address>
+      </div>
+      <form id="contact-form" novalidate>
+        <h2>Напишіть нам</h2>
+        <p><label for="name">Ім'я</label><br><input id="name" type="text"><span class="error"></span></p>
+        <p><label for="email">Email</label><br><input id="email" type="email"><span class="error"></span></p>
+        <p><label for="msg">Повідомлення</label><br><textarea id="msg" rows="4"></textarea><span class="error"></span></p>
+        <button class="btn" type="submit">Надіслати</button>
+        <p id="form-message" class="success"></p>
+      </form>
+    </section>
+
+    <section>
+      <h2>Квіти, з якими ми працюємо</h2>
+      <div class="flowers">
+        <figure><img src="img/flowers/rose-red.jpg" alt="Троянда"><figcaption>Троянда</figcaption></figure>
+        <figure><img src="img/flowers/peony.jpg" alt="Півонія"><figcaption>Півонія</figcaption></figure>
+        <figure><img src="img/flowers/tulip.jpg" alt="Тюльпан"><figcaption>Тюльпан</figcaption></figure>
+        <figure><img src="img/flowers/lily.jpg" alt="Лілія"><figcaption>Лілія</figcaption></figure>
+        <figure><img src="img/flowers/calla.jpg" alt="Калла"><figcaption>Калла</figcaption></figure>
+        <figure><img src="img/flowers/orchid.jpg" alt="Орхідея"><figcaption>Орхідея</figcaption></figure>
+        <figure><img src="img/flowers/amaryllis.jpg" alt="Амариліс"><figcaption>Амариліс</figcaption></figure>
+        <figure><img src="img/flowers/dahlia.jpg" alt="Жоржина"><figcaption>Жоржина</figcaption></figure>
+        <figure><img src="img/flowers/carnation.jpg" alt="Гвоздика"><figcaption>Гвоздика</figcaption></figure>
+        <figure><img src="img/flowers/alstroemeria.jpg" alt="Альстромерія"><figcaption>Альстромерія</figcaption></figure>
+        <figure><img src="img/flowers/gerbera.jpg" alt="Гербера"><figcaption>Гербера</figcaption></figure>
+        <figure><img src="img/flowers/sunflower.jpg" alt="Соняшник"><figcaption>Соняшник</figcaption></figure>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <div class="container">
+      <p>© 2026 Bloomelle. Доставка квітів по Києву.</p>
+      <p>Тел.: +38 (044) 123-45-67<br><a href="weather.html">Погода для доставки</a><br><a href="api-docs.html">API для розробників</a><br>Фото: Pexels</p>
+    </div>
+  </footer>
+
+  <script src="js/cart.js"></script>
+  <script src="js/form.js"></script>
+</body>
+</html>

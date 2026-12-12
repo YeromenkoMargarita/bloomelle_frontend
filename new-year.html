@@ -1,0 +1,113 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Новий рік - Bloomelle</title>
+  <link rel="icon" href="img/logo.png">
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700&display=swap">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <header>
+    <div class="container">
+      <a class="logo" href="index.html"><img src="img/logo.png" alt="Логотип">Bloomelle</a>
+      <nav>
+        <ul>
+        <li><a href="index.html">Головна</a></li>
+        <li><a href="catalog.html">Каталог</a></li>
+        <li><a href="new-year.html" class="active">Новий рік</a></li>
+        <li><a href="generator.html">Генератор</a></li>
+        <li><a href="delivery.html">Доставка</a></li>
+        <li><a href="about.html">Про нас</a></li>
+        </ul>
+      </nav>
+      <div class="header-right">
+        <a class="login" href="account.html">Кабінет</a>
+        <a class="cart" href="#">Кошик (0)</a>
+      </div>
+    </div>
+  </header>
+
+  <main class="container">
+    <nav class="breadcrumbs" aria-label="Хлібні крихти">
+      <a href="index.html">Головна</a> › <span>Новий рік</span>
+    </nav>
+    <section>
+      <h1>Новорічна колекція</h1>
+      <p class="gray">Ялинки з живих троянд, композиції з хвоєю, шишками й корицею. Збираємо в день доставки.</p>
+      <div class="cards">
+        <article class="card">
+          <img src="img/bouquets/zymova-zirka.jpg" alt="Букет Зимова зірка">
+          <h3>Букет «Зимова зірка»</h3>
+          <p class="category">Новорічні</p>
+          <p class="price">2 450 грн</p>
+          <a class="btn" href="bouquet.html?id=zymova-zirka">Замовити</a>
+        </article>
+        <article class="card">
+          <img src="img/bouquets/zolota-yalynka.jpg" alt="Букет Золота ялинка">
+          <h3>Букет «Золота ялинка»</h3>
+          <p class="category">Новорічні</p>
+          <p class="price">1 350 грн</p>
+          <a class="btn" href="bouquet.html?id=zolota-yalynka">Замовити</a>
+        </article>
+        <article class="card">
+          <img src="img/bouquets/yalynkova-kazka.jpg" alt="Букет Ялинкова казка">
+          <h3>Букет «Ялинкова казка»</h3>
+          <p class="category">Новорічні</p>
+          <p class="price">690 грн</p>
+          <a class="btn" href="bouquet.html?id=yalynkova-kazka">Замовити</a>
+        </article>
+        <article class="card">
+          <img src="img/bouquets/zymova-nizhnist.jpg" alt="Букет Зимова ніжність">
+          <h3>Букет «Зимова ніжність»</h3>
+          <p class="category">Новорічні</p>
+          <p class="price">1 650 грн</p>
+          <a class="btn" href="bouquet.html?id=zymova-nizhnist">Замовити</a>
+        </article>
+        <article class="card">
+          <img src="img/bouquets/lodianykova-kazka.jpg" alt="Букет Льодяникова казка">
+          <h3>Букет «Льодяникова казка»</h3>
+          <p class="category">Новорічні</p>
+          <p class="price">1 190 грн</p>
+          <a class="btn" href="bouquet.html?id=lodianykova-kazka">Замовити</a>
+        </article>
+        <article class="card">
+          <img src="img/bouquets/yabluchne-rizdvo.jpg" alt="Букет Яблучне Різдво">
+          <h3>Букет «Яблучне Різдво»</h3>
+          <p class="category">Новорічні</p>
+          <p class="price">1 290 грн</p>
+          <a class="btn" href="bouquet.html?id=yabluchne-rizdvo">Замовити</a>
+        </article>
+      </div>
+    </section>
+
+    <section>
+      <h2>Доставка у свята</h2>
+      <div class="table-scroll">
+      <table>
+        <caption>31 грудня останні замовлення приймаємо до 16:00</caption>
+        <thead>
+          <tr><th>Дата</th><th>Години доставки</th><th>Примітка</th></tr>
+        </thead>
+        <tbody>
+        <tr><td>24–30 грудня</td><td>8:00–22:00</td><td>звичайний графік, замовлення за добу</td></tr>
+        <tr><td>31 грудня</td><td>8:00–20:00</td><td>останнє замовлення до 16:00</td></tr>
+        <tr><td>1 січня</td><td>12:00–20:00</td><td>тільки готові букети з колекції</td></tr>
+        <tr><td>2–7 січня</td><td>9:00–21:00</td><td>повний асортимент</td></tr>
+        </tbody>
+      </table>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <div class="container">
+      <p>© 2026 Bloomelle. Доставка квітів по Києву.</p>
+      <p>Тел.: +38 (044) 123-45-67<br><a href="weather.html">Погода для доставки</a><br><a href="api-docs.html">API для розробників</a><br>Фото: Pexels</p>
+    </div>
+  </footer>
+
+  <script src="js/cart.js"></script>
+</body>
+</html>

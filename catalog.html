@@ -1,0 +1,198 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Каталог - Bloomelle</title>
+  <link rel="icon" href="img/logo.png">
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700&display=swap">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <header>
+    <div class="container">
+      <a class="logo" href="index.html"><img src="img/logo.png" alt="Логотип">Bloomelle</a>
+      <nav>
+        <ul>
+        <li><a href="index.html">Головна</a></li>
+        <li><a href="catalog.html" class="active">Каталог</a></li>
+        <li><a href="new-year.html">Новий рік</a></li>
+        <li><a href="generator.html">Генератор</a></li>
+        <li><a href="delivery.html">Доставка</a></li>
+        <li><a href="about.html">Про нас</a></li>
+        </ul>
+      </nav>
+      <div class="header-right">
+        <a class="login" href="account.html">Кабінет</a>
+        <a class="cart" href="#">Кошик (0)</a>
+      </div>
+    </div>
+  </header>
+
+  <main class="container">
+    <nav class="breadcrumbs" aria-label="Хлібні крихти">
+      <a href="index.html">Головна</a> › <span>Каталог</span>
+    </nav>
+    <h1>Каталог букетів</h1>
+    <div class="catalog">
+      <aside>
+        <form>
+          <h3>Пошук</h3>
+          <input id="search" type="text" placeholder="Назва букета">
+          <h3>Категорія</h3>
+        <label><input class="filter-category" type="checkbox" value="Новорічні"> Новорічні</label>
+        <label><input class="filter-category" type="checkbox" value="Романтичні"> Романтичні</label>
+        <label><input class="filter-category" type="checkbox" value="Ніжні"> Ніжні</label>
+        <label><input class="filter-category" type="checkbox" value="Яскраві"> Яскраві</label>
+        <label><input class="filter-category" type="checkbox" value="Весільні"> Весільні</label>
+        <label><input class="filter-category" type="checkbox" value="Польові"> Польові</label>
+          <h3>Ціна до: <span id="price-value">2 500 грн</span></h3>
+          <input id="price" type="range" min="500" max="2500" step="50" value="2500">
+          <h3>Сортування</h3>
+          <select id="sort">
+            <option value="default">За замовчуванням</option>
+            <option value="cheap">Спочатку дешевші</option>
+            <option value="expensive">Спочатку дорожчі</option>
+          </select>
+          <p><button id="reset-btn" class="btn btn-outline" type="button">Скинути фільтри</button></p>
+        </form>
+      </aside>
+      <section>
+        <p id="found" class="gray">Знайдено 17 букетів</p>
+        <p id="empty" class="gray" style="display: none">Нічого не знайдено. Спробуйте змінити фільтри.</p>
+      <div class="cards">
+        <article class="card">
+          <img src="img/bouquets/zymova-zirka.jpg" alt="Букет Зимова зірка">
+          <h3>Букет «Зимова зірка»</h3>
+          <p class="category">Новорічні</p>
+          <p class="price">2 450 грн</p>
+          <a class="btn" href="bouquet.html?id=zymova-zirka">Замовити</a>
+        </article>
+        <article class="card">
+          <img src="img/bouquets/zolota-yalynka.jpg" alt="Букет Золота ялинка">
+          <h3>Букет «Золота ялинка»</h3>
+          <p class="category">Новорічні</p>
+          <p class="price">1 350 грн</p>
+          <a class="btn" href="bouquet.html?id=zolota-yalynka">Замовити</a>
+        </article>
+        <article class="card">
+          <img src="img/bouquets/yalynkova-kazka.jpg" alt="Букет Ялинкова казка">
+          <h3>Букет «Ялинкова казка»</h3>
+          <p class="category">Новорічні</p>
+          <p class="price">690 грн</p>
+          <a class="btn" href="bouquet.html?id=yalynkova-kazka">Замовити</a>
+        </article>
+        <article class="card">
+          <img src="img/bouquets/zymova-nizhnist.jpg" alt="Букет Зимова ніжність">
+          <h3>Букет «Зимова ніжність»</h3>
+          <p class="category">Новорічні</p>
+          <p class="price">1 650 грн</p>
+          <a class="btn" href="bouquet.html?id=zymova-nizhnist">Замовити</a>
+        </article>
+        <article class="card">
+          <img src="img/bouquets/lodianykova-kazka.jpg" alt="Букет Льодяникова казка">
+          <h3>Букет «Льодяникова казка»</h3>
+          <p class="category">Новорічні</p>
+          <p class="price">1 190 грн</p>
+          <a class="btn" href="bouquet.html?id=lodianykova-kazka">Замовити</a>
+        </article>
+        <article class="card">
+          <img src="img/bouquets/yabluchne-rizdvo.jpg" alt="Букет Яблучне Різдво">
+          <h3>Букет «Яблучне Різдво»</h3>
+          <p class="category">Новорічні</p>
+          <p class="price">1 290 грн</p>
+          <a class="btn" href="bouquet.html?id=yabluchne-rizdvo">Замовити</a>
+        </article>
+        <article class="card">
+          <img src="img/bouquets/rozheva-mriia.jpg" alt="Букет Рожева мрія">
+          <h3>Букет «Рожева мрія»</h3>
+          <p class="category">Романтичні</p>
+          <p class="price">1 250 грн</p>
+          <a class="btn" href="bouquet.html?id=rozheva-mriia">Замовити</a>
+        </article>
+        <article class="card">
+          <img src="img/bouquets/iahidnyi-sorbet.jpg" alt="Букет Ягідний сорбет">
+          <h3>Букет «Ягідний сорбет»</h3>
+          <p class="category">Романтичні</p>
+          <p class="price">1 590 грн</p>
+          <a class="btn" href="bouquet.html?id=iahidnyi-sorbet">Замовити</a>
+        </article>
+        <article class="card">
+          <img src="img/bouquets/pudrova-nizhnist.jpg" alt="Букет Пудрова ніжність">
+          <h3>Букет «Пудрова ніжність»</h3>
+          <p class="category">Романтичні</p>
+          <p class="price">1 240 грн</p>
+          <a class="btn" href="bouquet.html?id=pudrova-nizhnist">Замовити</a>
+        </article>
+        <article class="card">
+          <img src="img/bouquets/buzkova-mriia.jpg" alt="Букет Бузковий туман">
+          <h3>Букет «Бузковий туман»</h3>
+          <p class="category">Ніжні</p>
+          <p class="price">1 180 грн</p>
+          <a class="btn" href="bouquet.html?id=buzkovyi-tuman">Замовити</a>
+        </article>
+        <article class="card">
+          <img src="img/bouquets/svitanok-u-sadu.jpg" alt="Букет Світанок у саду">
+          <h3>Букет «Світанок у саду»</h3>
+          <p class="category">Ніжні</p>
+          <p class="price">980 грн</p>
+          <a class="btn" href="bouquet.html?id=svitanok-u-sadu">Замовити</a>
+        </article>
+        <article class="card">
+          <img src="img/bouquets/perlynka.jpg" alt="Букет Перлинка">
+          <h3>Букет «Перлинка»</h3>
+          <p class="category">Ніжні</p>
+          <p class="price">890 грн</p>
+          <a class="btn" href="bouquet.html?id=perlynka">Замовити</a>
+        </article>
+        <article class="card">
+          <img src="img/bouquets/vyshnevyi-bal.jpg" alt="Букет Вишневий бал">
+          <h3>Букет «Вишневий бал»</h3>
+          <p class="category">Яскраві</p>
+          <p class="price">940 грн</p>
+          <a class="btn" href="bouquet.html?id=vyshnevyi-bal">Замовити</a>
+        </article>
+        <article class="card">
+          <img src="img/bouquets/smarahdovyi-poryv.jpg" alt="Букет Смарагдовий порив">
+          <h3>Букет «Смарагдовий порив»</h3>
+          <p class="category">Яскраві</p>
+          <p class="price">1 090 грн</p>
+          <a class="btn" href="bouquet.html?id=smarahdovyi-poryv">Замовити</a>
+        </article>
+        <article class="card">
+          <img src="img/bouquets/vanilna-khmara.jpg" alt="Букет Ванільна хмара">
+          <h3>Букет «Ванільна хмара»</h3>
+          <p class="category">Весільні</p>
+          <p class="price">1 380 грн</p>
+          <a class="btn" href="bouquet.html?id=vanilna-khmara">Замовити</a>
+        </article>
+        <article class="card">
+          <img src="img/bouquets/litnii-sad.jpg" alt="Букет Літній сад">
+          <h3>Букет «Літній сад»</h3>
+          <p class="category">Польові</p>
+          <p class="price">1 720 грн</p>
+          <a class="btn" href="bouquet.html?id=litnii-sad">Замовити</a>
+        </article>
+        <article class="card">
+          <img src="img/bouquets/lisova-feia.jpg" alt="Букет Лісова фея">
+          <h3>Букет «Лісова фея»</h3>
+          <p class="category">Польові</p>
+          <p class="price">860 грн</p>
+          <a class="btn" href="bouquet.html?id=lisova-feia">Замовити</a>
+        </article>
+      </div>
+      </section>
+    </div>
+  </main>
+
+  <footer>
+    <div class="container">
+      <p>© 2026 Bloomelle. Доставка квітів по Києву.</p>
+      <p>Тел.: +38 (044) 123-45-67<br><a href="weather.html">Погода для доставки</a><br><a href="api-docs.html">API для розробників</a><br>Фото: Pexels</p>
+    </div>
+  </footer>
+
+  <script src="js/cart.js"></script>
+  <script src="js/catalog.js"></script>
+</body>
+</html>

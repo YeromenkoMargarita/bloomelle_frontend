@@ -1,0 +1,130 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>API - Bloomelle</title>
+  <link rel="icon" href="img/logo.png">
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700&display=swap">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <header>
+    <div class="container">
+      <a class="logo" href="index.html"><img src="img/logo.png" alt="Логотип">Bloomelle</a>
+      <nav>
+        <ul>
+        <li><a href="index.html">Головна</a></li>
+        <li><a href="catalog.html">Каталог</a></li>
+        <li><a href="new-year.html">Новий рік</a></li>
+        <li><a href="generator.html">Генератор</a></li>
+        <li><a href="delivery.html">Доставка</a></li>
+        <li><a href="about.html">Про нас</a></li>
+        </ul>
+      </nav>
+      <div class="header-right">
+        <a class="login" href="account.html">Кабінет</a>
+        <a class="cart" href="#">Кошик (0)</a>
+      </div>
+    </div>
+  </header>
+
+  <main class="container">
+    <nav class="breadcrumbs" aria-label="Хлібні крихти">
+      <a href="index.html">Головна</a> › <span>API</span>
+    </nav>
+
+    <h1>API для розробників</h1>
+    <p class="gray">Сервер Bloomelle відповідає у форматі JSON. GET-запити можна відкрити прямо в браузері.</p>
+
+    <section>
+      <h2>Букети</h2>
+      <div class="table-scroll">
+      <table>
+        <thead>
+          <tr><th>Запит</th><th>Що робить</th><th>Приклад</th></tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td><span class="method get">GET</span> <code>/api/bouquets</code></td>
+            <td>усі букети; можна відфільтрувати <code>?category=</code></td>
+            <td><a href="/api/bouquets?category=Новорічні">новорічні букети</a></td>
+          </tr>
+          <tr>
+            <td><span class="method get">GET</span> <code>/api/bouquets/:id</code></td>
+            <td>один букет зі складом; 404, якщо такого немає</td>
+            <td><a href="/api/bouquets/rozheva-mriia">Рожева мрія</a></td>
+          </tr>
+          <tr>
+            <td><span class="method get">GET</span> <code>/api/generate</code></td>
+            <td>три згенеровані букети; параметри <code>occasion</code> (birthday, date, newyear, justbecause), <code>color</code> (ніжна, яскрава, біла, зимова), <code>budget</code> (500–5000)</td>
+            <td><a href="/api/generate?occasion=birthday&amp;color=ніжна&amp;budget=1500">спробувати</a></td>
+          </tr>
+        </tbody>
+      </table>
+      </div>
+    </section>
+
+    <section>
+      <h2>Користувачі</h2>
+      <div class="table-scroll">
+      <table>
+        <thead>
+          <tr><th>Запит</th><th>Тіло (JSON)</th><th>Відповідь</th></tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td><span class="method post">POST</span> <code>/api/register</code></td>
+            <td><code>{name, email, password}</code></td>
+            <td>201 - створено, 400 - помилки в полях, 409 - email уже зайнятий</td>
+          </tr>
+          <tr>
+            <td><span class="method post">POST</span> <code>/api/login</code></td>
+            <td><code>{email, password}</code></td>
+            <td>200 і cookie <code>session</code> на 7 днів, 401 - невірний email або пароль</td>
+          </tr>
+          <tr>
+            <td><span class="method get">GET</span> <code>/api/me</code></td>
+            <td>-</td>
+            <td><code>{user: {...}}</code> або <code>{user: null}</code>, якщо ніхто не увійшов</td>
+          </tr>
+          <tr>
+            <td><span class="method post">POST</span> <code>/api/logout</code></td>
+            <td>-</td>
+            <td>200, сесія видаляється з бази</td>
+          </tr>
+        </tbody>
+      </table>
+      </div>
+      <p class="gray">Помилки приходять у вигляді <code>{error: "текст"}</code> або <code>{errors: {поле: "текст"}}</code>.</p>
+    </section>
+
+    <section>
+      <h2>Замовлення</h2>
+      <div class="table-scroll">
+      <table>
+        <thead>
+          <tr><th>Запит</th><th>Тіло (JSON)</th><th>Відповідь</th></tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td><span class="method post">POST</span> <code>/api/orders</code></td>
+            <td><code>{name, phone, items: [{name, price, qty}]}</code></td>
+            <td>201 і <code>{id, total}</code>, 400 - помилки в полях або порожній кошик. Якщо покупець увійшов, замовлення прив'язується до його email</td>
+          </tr>
+        </tbody>
+      </table>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <div class="container">
+      <p>© 2026 Bloomelle. Доставка квітів по Києву.</p>
+      <p>Тел.: +38 (044) 123-45-67<br><a href="weather.html">Погода для доставки</a><br><a href="api-docs.html">API для розробників</a><br>Фото: Pexels</p>
+    </div>
+  </footer>
+
+  <script src="js/cart.js"></script>
+</body>
+</html>

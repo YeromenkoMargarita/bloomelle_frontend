@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Доставка - Bloomelle</title>
+  <link rel="icon" href="img/logo.png">
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700&display=swap">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <header>
+    <div class="container">
+      <a class="logo" href="index.html"><img src="img/logo.png" alt="Логотип">Bloomelle</a>
+      <nav>
+        <ul>
+        <li><a href="index.html">Головна</a></li>
+        <li><a href="catalog.html">Каталог</a></li>
+        <li><a href="new-year.html">Новий рік</a></li>
+        <li><a href="generator.html">Генератор</a></li>
+        <li><a href="delivery.html" class="active">Доставка</a></li>
+        <li><a href="about.html">Про нас</a></li>
+        </ul>
+      </nav>
+      <div class="header-right">
+        <a class="login" href="account.html">Кабінет</a>
+        <a class="cart" href="#">Кошик (0)</a>
+      </div>
+    </div>
+  </header>
+
+  <main class="container">
+    <nav class="breadcrumbs" aria-label="Хлібні крихти">
+      <a href="index.html">Головна</a> › <span>Доставка</span>
+    </nav>
+    <h1>Доставка і оплата</h1>
+
+    <section>
+      <h2>Тарифи доставки</h2>
+      <div class="table-scroll">
+      <table>
+        <caption>Доставляємо щодня з 8:00 до 22:00</caption>
+        <thead>
+          <tr><th>Район</th><th>Час</th><th>Вартість</th><th>Безкоштовно від</th></tr>
+        </thead>
+        <tbody>
+          <tr><td>Центр міста</td><td>60–90 хв</td><td>безкоштовно</td><td>1 000 грн</td></tr>
+          <tr><td>Лівий берег</td><td>90–120 хв</td><td>120 грн</td><td>1 500 грн</td></tr>
+          <tr><td>Правий берег (не центр)</td><td>90–120 хв</td><td>100 грн</td><td>1 500 грн</td></tr>
+          <tr><td>Передмістя до 20 км</td><td>2–3 год</td><td>250 грн</td><td>-</td></tr>
+        </tbody>
+      </table>
+      </div>
+    </section>
+
+    <section class="two-columns">
+      <div>
+        <h2>Оплата</h2>
+        <ul>
+          <li>Карткою на сайті</li>
+          <li>Переказом на картку</li>
+          <li>Готівкою кур'єру</li>
+        </ul>
+      </div>
+      <div>
+        <h2>Часті питання</h2>
+        <p><b>Чи можна замовити на конкретний час?</b><br>Так, вкажіть час у коментарі до замовлення.</p>
+        <p><b>Що, якщо отримувача немає вдома?</b><br>Кур'єр зателефонує і почекає до 15 хвилин.</p>
+        <p><b>А якщо на вулиці мороз?</b><br>Упаковуємо букет у кілька шарів. Подивіться <a href="weather.html">погоду для доставки</a> і оберіть найкращий день.</p>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <div class="container">
+      <p>© 2026 Bloomelle. Доставка квітів по Києву.</p>
+      <p>Тел.: +38 (044) 123-45-67<br><a href="weather.html">Погода для доставки</a><br><a href="api-docs.html">API для розробників</a><br>Фото: Pexels</p>
+    </div>
+  </footer>
+
+  <script src="js/cart.js"></script>
+</body>
+</html>
